@@ -73,4 +73,4 @@ $('pf').onsubmit=e=>{e.preventDefault();
  s.hidden=false;s.innerHTML='<p></p>';const p=s.firstChild;
  if(!WHATSAPP){p.textContent='This is a practice copy, so nothing was sent. On the live site, WhatsApp opens with this message:';const d=document.createElement('pre');d.textContent=m;s.append(d);return}
  const u='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(m);window.open(u,'_blank','noopener');p.textContent='WhatsApp has opened with your details. Press send there and they’ll reach us. ';const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent='Didn’t open? Try again.';p.append(a)};
-}</script><script src="lib/menu.js?v=2"></script></body></html>
+}</script><script src="lib/menu.js?v=2"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "70affbba8b444601870a8aacb22ec397"}'></script></body></html>
