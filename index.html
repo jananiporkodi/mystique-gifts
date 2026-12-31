@@ -202,7 +202,7 @@ document.querySelectorAll('[name=v]').forEach(i=>i.onchange=()=>all());$('who').
 function all(){words();R&&write();if(R){fill();people();dirty=1}keep()}
 const keep=()=>window.claude?.hot?.snapshot?.(()=>st());
 $('occ').onchange=$('bud').onchange=all;let pt;$('ppl').oninput=()=>{words();clearTimeout(pt);pt=setTimeout(()=>{R&&people();keep()},250)};$('ppl').onchange=()=>{$('ppl').value=st().p};$('co').oninput=()=>{if(R){print();write()}keep()};
-const LEADS='',WHATSAPP='919884426074';
+const LEADS='https://order-pipeline-app.vercel.app/api/public/leads',WHATSAPP='919884426074';
 const NEWS='https://mystique-ideas.jananiporkodi.workers.dev/subscribe';
 const VN=['Our pick','A warmer one','A bolder one'];
 const newRef=()=>[...crypto.getRandomValues(new Uint8Array(6))].map(n=>'23456789ABCDEFGHJKLMNPQRSTUVWXYZ'[n%32]).join('');
