@@ -32,3 +32,4 @@
 @keyframes drop{from{opacity:0;translate:0 -60px;rotate:5deg}}
 @media(max-height:640px) and (max-width:1060px){#menu small{display:none!important}}
 @media(prefers-reduced-motion:reduce){#menu a,.menu-open #menu a{animation:none!important;transition:none}.mb b{transition:none}}
+@media(max-width:820px){html{scroll-padding-top:24px}}
