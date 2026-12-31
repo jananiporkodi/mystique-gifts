@@ -1,0 +1,34 @@
+.top{align-items:center;gap:16px}
+.top:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--k);z-index:3}
+.top .side{display:flex;align-items:center;gap:12px;flex:none}
+.top .mb{display:none}
+#menu{display:flex;gap:10px;align-self:flex-start;margin:-12px 0 0 auto}
+#menu a{--s:12px;position:relative;display:block;padding-top:var(--s);color:var(--a);text-decoration:none;font:700 16px/1.2 var(--b);white-space:nowrap;transform-origin:50% 0;transition:padding-top .35s cubic-bezier(.3,1.6,.5,1);filter:drop-shadow(0 2px 3px rgba(24,38,95,.28))}
+#menu a:nth-child(even){--s:20px}
+#menu a:before{content:"";position:absolute;left:50%;top:0;width:2px;height:calc(var(--s) + 8px);margin-left:-1px;background:var(--k);z-index:1}
+#menu span{display:block;padding:19px 15px 11px;background:radial-gradient(circle at 50% 9px,var(--k) 0 2px,var(--a) 2.5px 4px,transparent 4.5px) #fff;clip-path:polygon(13px 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%,0 13px)}
+#menu small{display:none}
+#menu a[aria-current]{--s:26px}#menu a[aria-current] span{background-color:var(--m)}
+#menu a:focus-visible{outline:0}#menu a:focus-visible span{box-shadow:inset 0 0 0 3px var(--a)}
+@media(hover:hover){#menu a:hover{animation:swing .9s ease-out}#menu a:hover span{background-color:var(--m)}}
+@keyframes swing{0%{transform:rotate(0)}20%{transform:rotate(7deg)}45%{transform:rotate(-5deg)}70%{transform:rotate(3deg)}100%{transform:rotate(0)}}
+@media(max-width:1060px){
+.top img{width:112px!important}.top>a{position:relative;z-index:3}.top .side{position:relative;z-index:3}
+.top .mb{display:block;position:relative;width:48px;height:48px;border:0;background:none;cursor:pointer;padding:0}
+.mb i,.mb b{position:absolute;display:block;transition:transform .4s cubic-bezier(.3,1.5,.5,1)}
+.mb i{left:9px;top:21px;width:30px;height:19px;background:var(--a);border-radius:0 0 3px 3px}.mb i:after{content:"";position:absolute;left:12.5px;top:0;width:5px;height:19px;background:var(--m)}
+.mb b{left:6px;top:13px;width:36px;height:8px;background:var(--k);border-radius:2px;transform-origin:0 100%}
+.mb[aria-expanded=true] b{transform:translateY(-3px) rotate(-24deg)}
+.top[data-w=true] .mb i{background:#fff}
+#menu{position:absolute;left:0;top:0;width:100%;height:100vh;height:100svh;margin:0;padding:84px 24px 24px;background:var(--p);display:flex;flex-direction:column;align-items:center;gap:0;overflow-y:auto;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s;z-index:2}
+.menu-open #menu{visibility:visible;opacity:1}
+#menu a,#menu a:nth-child(even),#menu a[aria-current]{--s:18px;width:min(300px,84vw);flex:none;font-size:22px;white-space:normal}
+#menu a:first-child{--s:24px}#menu a:first-child:before{top:-90px;height:calc(var(--s) + 98px)}
+.top[data-w=true] #menu{background:var(--a)}
+#menu a:nth-child(odd){transform:rotate(-1.6deg)}#menu a:nth-child(even){transform:rotate(1.4deg)}
+#menu span{padding:21px 20px 13px;text-align:center;font-family:var(--d);font-weight:400}#menu small{display:block;font:400 15px/1.3 var(--b);margin-top:3px}
+.menu-open #menu a{animation:drop .5s cubic-bezier(.3,1.4,.5,1) backwards;animation-delay:calc(var(--i)*60ms)}
+.menu-open .top .btn{visibility:hidden}.menu-open{overflow:hidden}}
+@keyframes drop{from{opacity:0;translate:0 -60px;rotate:5deg}}
+@media(max-height:640px) and (max-width:1060px){#menu small{display:none!important}}
+@media(prefers-reduced-motion:reduce){#menu a,.menu-open #menu a{animation:none!important;transition:none}.mb b{transition:none}}
